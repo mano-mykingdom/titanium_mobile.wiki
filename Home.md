@@ -1,0 +1,1 @@
+Refer [here (Building_the_Titanium_SDK_From_Source)](http://docs.appcelerator.com/platform/latest/#!/guide/Building_the_Titanium_SDK_From_Source) to know, how we can build SDK from source
