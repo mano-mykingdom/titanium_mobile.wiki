@@ -1,3 +1,7 @@
+### Behaviour changes
+
+* By default action bar **`displayHomeAsUp`** will be set to `true` when **`exitOnClose`** of window is set to `false` or not defined.
+
 ### Bug fixes 
 
 * [AC-91](https://jira.appcelerator.org/browse/AC-91)
