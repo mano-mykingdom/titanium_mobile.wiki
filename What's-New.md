@@ -7,6 +7,12 @@
 * [AC-91](https://jira.appcelerator.org/browse/AC-91)
 * [TIMOB-12646](https://jira.appcelerator.org/browse/TIMOB-12646)
 
+### Ti.Platform
+
+* **carrier / getCarrier()**
+
+Returns user's the network carrier / operator name.
+
 ### Ti.UI.TableViewRow
 
 * **selectionAsOverlay / setSelectionAsOverlay(Boolean) / getSelectionAsOverlay()**
@@ -138,3 +144,30 @@ Support backgroundSelectedColor on iOS. For this to take effect properly button 
 * **selectedColor / setSelectedColor(String) / getSelectedColor()** 
 
 Support selectedColor on Android
+
+### Ti.UI.Switch
+
+* **trackShape / setTrackShape(int) / getThumbShape()**
+
+Apply a shape drawable for track of the switch. Internally calls [SwitchCompat.setTrackDrawable](http://developer.android.com/reference/android/support/v7/widget/SwitchCompat.html#setTrackDrawable(android.graphics.drawable.Drawable))
+
+**Usage**
+
+`Ti.UI.Switch.setTrackShape(Ti.App.Android.R.drawable.custom_track)`
+
+* **thumbShape / setThumbShape(int) / getThumbShape()**
+
+Apply a shape drawable for thumb of the switch. Internally calls [SwitchCompat.setThumbDrawable](http://developer.android.com/reference/android/support/v7/widget/SwitchCompat.html#setThumbDrawable(android.graphics.drawable.Drawable)))
+
+**Usage**
+
+`Ti.UI.Switch.setThumbShape(Ti.App.Android.R.drawable.custom_thumb)`
+
+* **trackTintColorOn / setTrackTintColorOn(String) / getTrackTintColorOn()**
+* **trackTintColorOff / setTrackTintColorOff(String) / getTrackTintColorOff()**
+* **thumbTintColorOn / setThumbTintColorOn(String) / getThumbTintColorOn()**
+* **thumbTintColorOff / setThumbTintColorOff(String) / getThumbTintColorOff()**
+
+Optionally apply a custom color for both checked and unchecked states of the shapes in the drawable.
+
+All the above properties are specific to Android platform, applied only when `Ti.UI.Switch.style` is `Ti.UI.Android.SWITCH_STYLE_SWITCH`
