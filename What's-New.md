@@ -46,7 +46,7 @@ Sets the initial action bar background color. After opening the window should us
 **TitleAttributes**
  * title - (String) title for action bar
  * subtitle - (String) subtitle for action bar
- * font - (String|Object) [Titanium Font Object](http://docs.appcelerator.com/platform/latest/#!/api/Font) or String. Only fontfamily will be applied, fontSize or fontWeight will be ignored.
+ * font - (Object) [Titanium Font Object](http://docs.appcelerator.com/platform/latest/#!/api/Font).
  * color - (String) color for the title / subtitle
 
 Sets the initial action bar title & subtitle properties. After opening the window should use `Ti.Android.ActionBar.setTitleAttributes` for title / `Ti.Android.ActionBar.setSubtitleAttributes` for subtitle.
