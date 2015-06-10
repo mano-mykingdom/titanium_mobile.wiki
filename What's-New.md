@@ -171,3 +171,8 @@ Apply a shape drawable for thumb of the switch. Internally calls [SwitchCompat.s
 Optionally apply a custom color for both checked and unchecked states of the shapes in the drawable.
 
 All the above properties are specific to Android platform, applied only when `Ti.UI.Switch.style` is `Ti.UI.Android.SWITCH_STYLE_SWITCH`
+
+### Ti.UI.Android.ProgressIndicator
+
+* **color / setColor(String) / getColor()**
+* **font / setFont(Font) / getFont()**
