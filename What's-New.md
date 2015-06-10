@@ -49,7 +49,7 @@ Sets the initial action bar background color. After opening the window should us
  * font - (Object) [Titanium Font Object](http://docs.appcelerator.com/platform/latest/#!/api/Font).
  * color - (String) color for the title / subtitle
 
-Sets the initial action bar title & subtitle properties. After opening the window should use `Ti.Android.ActionBar.setTitleAttributes` for title / `Ti.Android.ActionBar.setSubtitleAttributes` for subtitle.
+Sets the initial action bar title & subtitle attributes. After opening the window should use `Ti.Android.ActionBar.setTitleAttributes` for title / `Ti.Android.ActionBar.setSubtitleAttributes` for subtitle.
 
 * **statusBarColor / setStatusBarColor(String) / getStatusBarColor()**
 
@@ -75,7 +75,7 @@ Apply the custom background color of the action bar.
 Apply custom font & color for action bar's title / subtitle
 
 **Usage**
- `Ti.Android.currentActivity.getActionBar().setTitleProperties({
+ `Ti.Android.currentActivity.getActionBar().setTitleAttributes({
   title : "Custom Title",
   font : "Custom-Font-Family",
   color: "#000000"
