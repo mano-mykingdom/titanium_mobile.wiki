@@ -13,6 +13,10 @@
 
 Returns user's the network carrier / operator name.
 
+* **dateFormat / getDateFormat()**
+
+Returns the device's date format based on user settings or current locale.
+
 ### Ti.UI.TableViewRow
 
 * **selectionAsOverlay / setSelectionAsOverlay(Boolean) / getSelectionAsOverlay()**
