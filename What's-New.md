@@ -180,3 +180,45 @@ All the above properties are specific to Android platform, applied only when `Ti
 
 * **color / setColor(String) / getColor()**
 * **font / setFont(Font) / getFont()**
+
+### Ti.Calendar
+
+* **ACCESS_NONE**
+* **ACCESS_FREEBUSY**
+* **ACCESS_READ**
+* **ACCESS_RESPOND**
+* **ACCESS_OVERRIDE**
+* **ACCESS_CONTRIBUTOR**
+* **ACCESS_EDITOR**
+* **ACCESS_OWNER**
+* **ACCESS_ROOT**
+
+Constants to be used with `createCalendarOptions.accessLevel`
+
+* **createCalendar(createCalendarOptions)**
+
+Creates a new calendar (with account_type as LOCAL on android) and returns the newly created calendar object.
+
+**Usage**
+ `Ti.Calendar.createCalendar({
+	accountName : "Titanium",
+	name : "ticalendar",
+	color : "blue",
+	accessLevel : Ti.Calendar.ACCESS_OWNER
+ });`
+
+* **deleteCalendar(deleteCalendarOptions)**
+
+Deletes the calendar associated with the given id and returns true on success.
+
+**Usage**
+ `Ti.Calendar.deleteCalendar({
+	accountName : "Titanium",
+        id: 5
+ });`
+
+### Ti.Calendar.Event
+
+* **remove()**
+
+Deletes the event from calendar.
