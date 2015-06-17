@@ -217,6 +217,13 @@ Deletes the calendar associated with the given id and returns true on success.
         id: 5
  });`
 
+### Ti.Calendar.Calendar
+
+* **accountName / getAccountName()**
+* **accountType / getAccountType()**
+
+returns the `account_type` and `account_name` for the calendar.
+
 ### Ti.Calendar.Event
 
 * **remove()**
