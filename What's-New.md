@@ -81,7 +81,9 @@ Apply custom font & color for action bar's title / subtitle
 **Usage**
  `Ti.Android.currentActivity.getActionBar().setTitleAttributes({
   title : "Custom Title",
-  font : "Custom-Font-Family",
+  font : {
+   fontFamily: "Roboto-Bold"
+  },
   color: "#000000"
 });`
 
@@ -193,29 +195,21 @@ All the above properties are specific to Android platform, applied only when `Ti
 * **ACCESS_OWNER**
 * **ACCESS_ROOT**
 
-Constants to be used with `createCalendarOptions.accessLevel`
+Constants to be used with `createCalendarOptions.accessLevel` **(Android only)**.
 
 * **createCalendar(createCalendarOptions)**
 
-Creates a new calendar (with account_type as LOCAL on android) and returns the newly created calendar object.
+Creates a new local calendar and returns the newly created calendar object.
 
 **Usage**
  `Ti.Calendar.createCalendar({
 	accountName : "Titanium",
 	name : "ticalendar",
 	color : "blue",
-	accessLevel : Ti.Calendar.ACCESS_OWNER
+	accessLevel : Ti.Calendar.ACCESS_OWNER 
  });`
 
-* **deleteCalendar(deleteCalendarOptions)**
-
-Deletes the calendar associated with the given id and returns true on success.
-
-**Usage**
- `Ti.Calendar.deleteCalendar({
-	accountName : "Titanium",
-        id: 5
- });`
+ `accountName` and `accessLevel` are allowed on Android only. 
 
 ### Ti.Calendar.Calendar
 
@@ -223,6 +217,10 @@ Deletes the calendar associated with the given id and returns true on success.
 * **accountType / getAccountType()**
 
 returns the `account_type` and `account_name` for the calendar.
+
+* **remove()**
+
+Deletes the calendar object.
 
 ### Ti.Calendar.Event
 
