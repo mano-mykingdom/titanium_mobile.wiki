@@ -17,6 +17,16 @@ Returns user's the network carrier / operator name.
 
 Returns the device's date format based on user settings or current locale.
 
+### Ti.UI.TableView
+
+* **filterText / setFilterText(String) / getFilterText()**
+
+Same as `Ti.UI.ListView.searchText`
+
+* **keepSectionsWithNoRowsInSearch / setKeepSectionsWithNoRowsInSearch(Boolean) / getKeepSectionsWithNoRowsInSearch()**
+
+Exclude sections with no rows in it after filter is applied. **(iOS only. On Android all sections are just a row with special className. It can be filtered out when filterAttribute exists)**
+
 ### Ti.UI.TableViewRow
 
 * **selectionAsOverlay / setSelectionAsOverlay(Boolean) / getSelectionAsOverlay()**
