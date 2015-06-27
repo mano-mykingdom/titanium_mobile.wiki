@@ -226,7 +226,7 @@ Creates a new local calendar and returns the newly created calendar object.
 * **accountName / getAccountName()**
 * **accountType / getAccountType()**
 
-returns the `account_type` and `account_name` for the calendar.
+returns the `account_type` and `account_name` for the calendar **(Android only)**.
 
 * **remove()**
 
