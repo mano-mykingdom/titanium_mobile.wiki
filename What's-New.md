@@ -4,7 +4,6 @@
 
 ### Bug fixes 
 
-* [AC-91](https://jira.appcelerator.org/browse/AC-91)
 * [TIMOB-12646](https://jira.appcelerator.org/browse/TIMOB-12646)
 
 ### Ti.Platform
