@@ -2,6 +2,8 @@
 
 * By default action bar **`displayHomeAsUp`** will be set to `true` when **`exitOnClose`** of window is set to `false` or not defined.
 
+* Setting **`Ti.UI.TabGroup.translucent`** will not only update the more tab navigation bar's `translucent` property, but will also update the tabBar's `translucent` property.
+
 ### Bug fixes 
 
 * [TIMOB-12646](https://jira.appcelerator.org/browse/TIMOB-12646)
