@@ -18,6 +18,12 @@ Returns user's the network carrier / operator name.
 
 Returns the device's date format based on user settings or current locale.
 
+### Ti.UI.WebView
+
+* **headers / setHeaders(Object) / getHeaders()** 
+
+Add custom headers to the WebView request, similar to [Titanium.Network.HTTPClient.setRequestHeader()](http://docs.appcelerator.com/platform/latest/#!/api/Titanium.Network.HTTPClient-method-setRequestHeader) **(iOS only)**.
+
 ### Ti.UI.TableView
 
 * **filterText / setFilterText(String) / getFilterText()**
